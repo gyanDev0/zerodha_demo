@@ -1,0 +1,19 @@
+.head{
+
+    display: flex;
+    justify-content: space-between; 
+    padding: 10px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+.right_head{
+    display: flex;
+    gap: 20px;
+}
+.landing{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    gap: 2px;}
